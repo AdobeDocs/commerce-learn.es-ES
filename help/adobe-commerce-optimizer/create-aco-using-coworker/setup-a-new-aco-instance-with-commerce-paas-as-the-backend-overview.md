@@ -60,7 +60,7 @@ Descubra cómo Adobe CX Enterprise Coworker ayuda a crear un sitio de Adobe Comm
 
 Vea la serie para obtener el tutorial completo o vuelva a ver vídeos individuales de una parte específica del proceso.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3508995?captions=spa&learn=on)
 
 ## Vídeos relacionados
 
