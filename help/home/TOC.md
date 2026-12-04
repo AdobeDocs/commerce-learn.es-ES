@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre Adobe Commerce y Magento Open
 breadcrumb-title: Vídeos y tutoriales
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: ad78f02569334535328e461058865f03022879aa
+source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
 workflow-type: tm+mt
-source-wordcount: '1145'
+source-wordcount: '1153'
 ht-degree: 2%
 ---
 
@@ -45,7 +45,8 @@ ht-degree: 2%
 + Adobe Commerce Optimizer {#adobe-commerce-optimizer}
   + [Información general](../adobe-commerce-optimizer/overview.md)
   + [Cree su primera instancia de Adobe Commerce Optimizer](../adobe-commerce-optimizer/create-first-instance.md)
-  + [Commerce Optimizer con un servidor PaaS de Commerce: Información general](../adobe-commerce-optimizer/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
+  + [Commerce Optimizer con un servidor PaaS de Commerce: Información general](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
+  + [Requisitos previos para un sitio de Commerce Optimizer con PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
   + [Administrar instancias de Adobe Commerce Optimizer](../adobe-commerce-optimizer/managing-instances.md)
   + [Ingesta de datos de muestra](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [Primera consulta con GraphQL](../adobe-commerce-optimizer/first-query.md)
