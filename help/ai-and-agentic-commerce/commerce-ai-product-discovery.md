@@ -59,5 +59,5 @@ A medida que los compradores recurren cada vez más a las superficies de IA como
 * Enriquecimiento del catálogo que genera nombres y descripciones de productos optimizados para IA
 * Validación de mejoras con AI Content Visibility Checker
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492326?captions=spa)
 
