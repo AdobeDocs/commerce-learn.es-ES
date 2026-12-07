@@ -39,7 +39,7 @@ Shopper MCP Server for Adobe Commerce ayuda a los desarrolladores a crear experi
 * Cierre de compra completado en la conversación, sin salir
 * Directrices contextuales posteriores a la compra específicas del producto comprado
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492317?captions=spa)
 
 ## Recursos adicionales
 
