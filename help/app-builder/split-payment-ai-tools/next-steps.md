@@ -8,14 +8,12 @@ level: Intermediate
 doc-type: Tutorial
 duration: 269
 jira: KT-20902
-last-substantial-update: 2026-04-27T00:00:00Z
+last-substantial-update: 2026-04-27
 source-git-commit: 63ac13d8c5a97ee81dcdd1f3785a9875aaf2a4db
 workflow-type: tm+mt
 source-wordcount: '852'
 ht-degree: 0%
-
 ---
-
 # POC de pagos divididos: pasos siguientes después de la prueba de concepto
 
 El tablero de demostración y el script de simulación que ha creado en este tutorial son intencionadamente aproximados. Existen para probar el patrón. En esta página se describe una ruta práctica que abarca desde la prueba de concepto hasta el desarrollo de App Builder de estilo de producción.
