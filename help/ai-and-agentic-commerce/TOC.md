@@ -2,20 +2,19 @@
 user-guide-title: Vídeos y tutoriales de IA y Commerce agéntico
 user-guide-description: Obtenga información acerca de las capacidades de IA y comercio agéntico en Adobe Commerce a través de vídeos y tutoriales.
 breadcrumb-title: IA y Agentic Commerce
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '81'
-ht-degree: 2%
+source-wordcount: '80'
+ht-degree: 1%
 ---
 
 # IA y Agentic Commerce {#ai-and-agentic-commerce}
 
-+ MCP de Commerce {#commerce-mcp}
-  + [Información general](./commerce-mcp-overview.md)
 + [Búsqueda semántica](./semantic-search.md)
 + Agentic Commerce {#agentic-commerce}
   + [Descubrimiento de productos](./commerce-ai-product-discovery.md)
   + [Descubrimiento de productos de IA para plataformas de comercio de terceros](./commerce-ai-product-discovery-third-party-platforms.md)
+  + [MCP de comprador](./commerce-mcp-overview.md)
   + [Creación agéntica](./agentic-authoring.md)
   + [Desarrollo agéntico](./agentic-development.md)
 

@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Descubrimiento del producto de Commerce AI
@@ -61,3 +61,6 @@ A medida que los compradores recurren cada vez más a las superficies de IA como
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492326?captions=spa)
 
+## Recursos adicionales
+
+Para obtener más información sobre cómo mejorar la forma en que los agentes de IA acceden, comprenden y relacionan los productos con la intención del comprador, consulte la [Guía de detección de productos de IA](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/guide-overview).
