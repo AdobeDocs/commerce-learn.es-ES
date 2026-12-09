@@ -56,7 +56,7 @@ Este vídeo muestra la integración entre Adobe Brand Visibility y Adobe Commerc
 * Generación de nombres y descripciones de productos centrados en el comprador mediante el enriquecimiento del catálogo
 * Volver a sincronizar contenido de producto enriquecido con Salesforce Commerce Cloud y ver la experiencia de tienda actualizada
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509186?captions=spa)
 
 ## Recursos adicionales
 
