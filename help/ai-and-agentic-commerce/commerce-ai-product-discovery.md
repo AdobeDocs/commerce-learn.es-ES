@@ -63,4 +63,4 @@ A medida que los compradores recurren cada vez más a las superficies de IA como
 
 ## Recursos adicionales
 
-Para obtener más información sobre cómo mejorar la forma en que los agentes de IA acceden, comprenden y relacionan los productos con la intención del comprador, consulte la [Guía de detección de productos de IA](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview).
+Para obtener más información sobre cómo mejorar la forma en que los agentes de IA acceden, comprenden y relacionan los productos con la intención del comprador, consulte la [Guía de detección de productos de IA](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/guide-overview).
