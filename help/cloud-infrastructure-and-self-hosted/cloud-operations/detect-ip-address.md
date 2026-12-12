@@ -50,7 +50,7 @@ Obtenga información sobre cómo detectar direcciones IP para diferentes entorno
 
 * Descubra cómo descubrir la dirección IP de cualquier entorno en Adobe Commerce Cloud.
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510219?captions=spa&learn=on)
 
 ## Comando para obtener la dirección IP
 
