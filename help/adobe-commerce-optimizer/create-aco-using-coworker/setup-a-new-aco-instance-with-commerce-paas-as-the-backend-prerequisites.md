@@ -36,7 +36,7 @@ Descubra qué requisitos previos comprobar antes de utilizar Adobe CX Enterprise
 
 Esta sesión solo comprueba los requisitos previos. La siguiente sesión trata sobre la recopilación de los detalles de la conexión.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509226?captions=spa)
 
 ## Vídeos relacionados
 

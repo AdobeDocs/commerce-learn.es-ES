@@ -61,7 +61,7 @@ Aprenda a utilizar Adobe CX Enterprise Coworker para localizar los detalles de c
 
 Esta sesión solo recopila detalles de conexión. Mantenga estos valores disponibles para las tareas de configuración que se realicen más adelante en la serie.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510347?captions=spa)
 
 ## Vídeos relacionados
 
