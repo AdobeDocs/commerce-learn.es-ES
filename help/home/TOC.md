@@ -4,9 +4,9 @@ user-guide-description: Obtenga información sobre Adobe Commerce y Magento Open
 breadcrumb-title: Vídeos y tutoriales
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: c60c6c9fe2a435be26007e4903ee1d400c20ed0b
+source-git-commit: 784cb93358e13c078cb3b29ebcf723c2cc0e10d6
 workflow-type: tm+mt
-source-wordcount: '1160'
+source-wordcount: '1168'
 ht-degree: 2%
 ---
 
@@ -48,6 +48,7 @@ ht-degree: 2%
   + [Commerce Optimizer con un servidor PaaS de Commerce: Información general](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [Requisitos previos para un sitio de Commerce Optimizer con PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
   + [Detalles de conexión de Commerce Optimizer con PaaS](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
+  + [Instale el conector de Commerce Optimizer y verifique la sincronización](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-commerce-connector-install-enable-integration-and-initial-sync-and-verify-the-sync.md)
   + [Administrar instancias de Adobe Commerce Optimizer](../adobe-commerce-optimizer/managing-instances.md)
   + [Ingesta de datos de muestra](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [Primera consulta con GraphQL](../adobe-commerce-optimizer/first-query.md)
@@ -316,7 +317,7 @@ ht-degree: 2%
     + [Desarrollo de PWA Docker](../pwa/pwa-docker-development.md)
     + [Configuración de Venia para desarrollo](../pwa/set-up-venia-for-dev.md)
 
-+ [IA y comercio agéntico](https://experienceleague.adobe.com/es/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
++ [IA y comercio agéntico](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
 
 + Monitorización, análisis y asistencia {#monitoring-analytics-support}
   + Observabilidad {#observability}
