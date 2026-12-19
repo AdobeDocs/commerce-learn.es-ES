@@ -65,4 +65,4 @@ Mantenga las credenciales de la API privadas, especialmente el secreto del clien
 
 Con el conector instalado y la sincronización del catálogo verificada, vuelva a Coworker para el siguiente paso de la implementación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510542?captions=spa&learn=on)
