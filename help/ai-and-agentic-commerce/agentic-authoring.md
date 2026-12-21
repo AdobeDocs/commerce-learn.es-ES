@@ -16,14 +16,12 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: a72c02bee5e94e7357800fe42cd86f5166a12e9b
 workflow-type: tm+mt
-source-wordcount: '171'
+source-wordcount: '159'
 ht-degree: 0%
 ---
 # Creación agéntica
-
-[!BADGE Próximamente]{type=Informative tooltip="Esta función estará disponible próximamente y sujeta a cambios."}
 
 Experience Workspace es el entorno de creación auténtico que ofrece a los especialistas en marketing y a los desarrolladores una superficie unificada (estructura de archivos, contenido de página, metadatos y vista previa en directo) en un solo lugar. Su asistente de creación de IA se ejecuta en MCP. Se conecta directamente al catálogo de productos y al contenido de la marca para que pueda describir lo que desea crear y ver cómo aparece, sin cambiar de pestaña, copiar y pegar ni rellenar tickets.
 
@@ -41,7 +39,7 @@ Experience Workspace es el entorno de creación auténtico que ofrece a los espe
 * Peticiones de datos en lenguaje natural para consultar el catálogo y generar páginas de campaña completas
 * Edición en el nivel de bloque y previsualización de procesamiento perimetral en directo antes de publicar
 
->[!VIDEO](https://video.tv.adobe.com/v/3492299?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/3492281)
 
 <!-- ## Additional resources -->
 
