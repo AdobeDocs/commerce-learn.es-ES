@@ -47,4 +47,4 @@ El ejemplo utiliza `default` como configuración regional de origen. El catálog
 
 Mantenga disponibles el ID de instancia, el extremo de GraphQL, el ID de vista de catálogo y la configuración regional de origen. La siguiente sesión utiliza el Creador del sitio de Adobe para crear la tienda de Edge Delivery Services.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510586?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510589?captions=spa&learn=on)
